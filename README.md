@@ -1,19 +1,19 @@
 # Algorithms and Data Structures Final Project
 
-This repository contains the final project for the Algorithms and Data Structures course at [Nome Università]. The project implements algorithms in C and includes automated testing with input/output files and a Python script for validation.
+Final project for the Algorithms and Data Structures course at Politecnico di Milano. The project implements an algorithm in C as described in the project specifications. The repository contains the source code, automated testing and project requirements.
 
 ---
 
 ## Overview
 
-The goal of this project was to implement and test algorithms in C as described in the project requirements. The repository includes the source code, test files, and scripts for automated validation.
+The goal of this project was to implement and test algorithms in C as described in the project requirements.
 
 ---
 
 ## Project Structure
 
-- `src/`: Contains the C source code for the main algorithms.
-- `test/`: Contains input files, output files, a Python script for running tests, and a shell script to launch the test suite.
+- `HighwayPlanner/src/`: Contains the C source code for the main algorithms.
+- `HighwayPlanner/test/`: Contains input files, output files, a Python script for running tests, and a shell script to launch the test suite.
 - `Deliverables/`: Contains the project requirements and documentation.
 
 ---
