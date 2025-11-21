@@ -12,9 +12,9 @@ The goal of this project was to implement and test algorithms in C as described 
 
 ## Project Structure
 
-- `HighwayPlanner/src/`: Contains the C source code for the main algorithms.
+- `HighwayPlanner/src/`: Contains the C source code for the main algorithm.
 - `HighwayPlanner/test/`: Contains input files, output files, a Python script for running tests, and a shell script to launch the test suite.
-- `Deliverables/`: Contains the project requirements and documentation.
+- `Deliverables/`: Contains the project requirements.
 
 ---
 
