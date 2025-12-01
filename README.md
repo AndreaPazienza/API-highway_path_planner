@@ -1,6 +1,6 @@
 # Algorithms and Data Structures Final Project
 
-Final project for the Algorithms and Data Structures course at Politecnico di Milano. The project implements an algorithm in C as described in the project specifications. The repository contains the source code, automated testing and project requirements.
+Final project for the Algorithms and Data Structures course at Politecnico di Milano. The project implements an algorithm in C as described in the project specifications. The repository contains the source code, automated testing, and project requirements.
 
 ---
 
@@ -20,10 +20,9 @@ The goal of this project was to implement and test algorithms in C as described 
 
 ## How to Run the Project
 
-1. Compile the C code in the `src/` folder.
-2. Place the compiled executable in the `test/` folder.
-3. Run the shell script in the `test/` folder to execute all tests: ./run_tests.sh
-
+1. Compile the C code in the `HighwayPlanner/src/` folder.
+2. Place the compiled executable in the `HighwayPlanner/test/` folder.
+3. Run the shell script in the `HighwayPlanner/test/` folder to execute all tests: `./run_tests.sh`.
 
 The script will run the Python validation script and check if the outputs match the expected results.
 
