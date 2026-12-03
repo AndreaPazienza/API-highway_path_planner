@@ -15,7 +15,7 @@ The implementation processes the largest test input (49 MB) in less than one sec
 ## Project Structure
 
 - `HighwayPlanner/`: Contains the source code and the tests.
-  - `src/HighwayPlanner.c`: The C implementation of the planner.
+  - `src/HighwayPlanner.c`: Implements the planner in C.
   - `test/`: Contains the test inputs (`open_N.txt`) and expected outputs (`open_N.output.txt`).
     - `run_tests.sh`: Runs all the tests and checks the outputs.
     - `test_multiple_open.py`: Runs all the tests with a timeout and reports failures, crashes and timeouts.
