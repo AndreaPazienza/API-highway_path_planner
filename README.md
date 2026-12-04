@@ -61,5 +61,4 @@ This project was developed as part of the Algorithms and Principles of Computer 
 
 ## Acknowledgements
 
-The project specifications were provided by the course instructors.  
-The timing script `test_multiple_open.py` was written by Luca Varisco.
+The project specifications were provided by the course instructors.
