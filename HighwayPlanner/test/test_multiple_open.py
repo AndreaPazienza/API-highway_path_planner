@@ -1,5 +1,3 @@
-#created by Luca Varisco
-
 import subprocess
 import time
 import argparse
